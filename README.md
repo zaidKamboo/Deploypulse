@@ -206,8 +206,8 @@ DeployPulse/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/zaidKamboo/Deployplus.git
-cd Deployplus
+git clone https://github.com/zaidKamboo/Deploypulse.git
+cd Deploypulse
 ```
 
 ### 2. Backend Setup
@@ -223,6 +223,8 @@ Create a `.env` file inside the backend directory:
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
+CLIENT_URL = your_frontend_url
+
 ```
 
 Add any additional environment variables required by your backend configuration.
@@ -404,7 +406,7 @@ Add your demonstration video link here: `https://drive.google.com/file/d/1Qb-ixZ
 **Zaid Kamboo**  
 MERN Stack Developer
 
-GitHub: `[Visit my github.](https://github.com/zaidKamboo)`
+GitHub: `https://github.com/zaidKamboo`
 
 ---
 
