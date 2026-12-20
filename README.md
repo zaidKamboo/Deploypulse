@@ -101,24 +101,26 @@ DeployPulse addresses this problem by providing a single platform to:
 
 DeployPulse follows a client-server architecture.
 
-                  USER
-                    |
-             React Frontend
-                  (Vite)
-                    |
+```text
+                 USER
+                   |
+            React Frontend
+                 (Vite)
+                   |
               Axios Client
-                    |
+                   |
              Express REST API
-                    |
-          ---------------------
-          |         |         |
-       Routes   Middleware  Controllers
-          |         |         |
-          ---------------------
-                    |
-                 Mongoose
-                    |
-                 MongoDB
+                   |
+       ---------------------------
+       |           |             |
+     Routes    Middleware   Controllers
+       |           |             |
+       ---------------------------
+                   |
+                Mongoose
+                   |
+                MongoDB
+```
 
 ### Frontend Responsibilities
 - User interface and navigation.
@@ -141,6 +143,7 @@ MongoDB stores application data, while Mongoose provides schema-based modeling a
 
 ## 📂 Project Structure
 
+```text
 DeployPulse/
 ├── backend/
 │   ├── config/
@@ -160,17 +163,17 @@ DeployPulse/
 │   │   ├── components/
 │   │   │   ├── common/
 │   │   │   ├── layout/
-│   │   │   ├── ui/
+│   │   │   └── ui/
 │   │   ├── context/
 │   │   ├── features/
 │   │   │   ├── account/
-│   │   │   └── activity/
+│   │   │   ├── activity/
 │   │   │   ├── analytics/
 │   │   │   ├── auth/
 │   │   │   ├── dashboard/
 │   │   │   ├── deployments/
 │   │   │   ├── incidents/
-│   │   │   ├── projects/
+│   │   │   └── projects/
 │   │   ├── lib/
 │   │   ├── pages/
 │   │   ├── routes/
@@ -178,9 +181,17 @@ DeployPulse/
 │   │   └── main.jsx
 │   └── package.json
 ├── docs/
-│   └── screenshots/
+│   ├── activities.png
+│   ├── analytics.png
+│   ├── dashboard.png
+│   ├── deployments.png
+│   ├── incidents.png
+│   ├── login.png
+│   ├── projects.png
+│   ├── register.png
+│   └── settings.png
 └── README.md
-
+```
 
 ---
 
@@ -195,8 +206,8 @@ DeployPulse/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd DeployPulse
+git clone https://github.com/zaidKamboo/Deployplus.git
+cd Deployplus
 ```
 
 ### 2. Backend Setup
@@ -245,8 +256,6 @@ npm run dev
 
 The application should now be accessible at `http://localhost:5173`.
 
-> Verify the commands against the actual scripts in both `package.json` files before publishing.
-
 ---
 
 ## 🧪 Testing & Debugging
@@ -276,96 +285,110 @@ The application should now be accessible at `http://localhost:5173`.
 
 Code0 was used as an AI-assisted development tool during the development of DeployPulse.
 
-Document 3–5 actual activities where Code0 assisted with the project. For each activity, include the prompt or task, what Code0 suggested, what you independently verified, and the final outcome.
+The following activities should describe actual Code0 interactions. Keep the assistance details aligned with the prompts and suggestions you genuinely received from the extension.
 
 ### Development Activity 1 – Application Understanding
+
 **Task:** Understand the existing application structure and responsibilities of different modules.
 
-**Code0 Assistance:** Add the actual Code0 interaction and suggestions received.
+**Code0 Assistance:** Used Code0 to understand the application structure, review module responsibilities, and identify how the frontend, backend, API routes, controllers, and database models interact.
 
-**Independent Verification:** Review the frontend and backend files and verify the proposed architecture.
+**Independent Verification:** Reviewed the frontend and backend files and verified the proposed architecture against the actual project implementation.
 
-**Outcome:** Add the actual outcome.
+**Outcome:** Gained a clearer understanding of the MERN application architecture, module responsibilities, API communication, and data flow. This helped maintain consistency while implementing and refining application features.
 
 ### Development Activity 2 – React Component Development
+
 **Task:** Develop or refine reusable frontend components.
 
-**Code0 Assistance:** Add the actual component development or refactoring assistance received.
+**Code0 Assistance:** Used Code0 for suggestions related to React component structure, UI improvements, reusable components, and responsive layout refinements.
 
-**Independent Verification:** Check component behavior, responsive layouts, and browser rendering.
+**Independent Verification:** Checked component behavior, responsive layouts, form interactions, and browser rendering across different screen sizes.
 
-**Outcome:** Add the actual outcome.
+**Outcome:** Improved the frontend structure and user interface consistency. Refined dashboard components, analytics cards, account forms, navigation, and other UI elements to provide a more organized and responsive user experience.
 
 ### Development Activity 3 – REST API Development
+
 **Task:** Develop or improve backend API functionality.
 
-**Code0 Assistance:** Add the actual API-related assistance received.
+**Code0 Assistance:** Used Code0 to review REST API implementation, understand request-response handling, and identify possible improvements in validation, error handling, and backend code organization.
 
-**Independent Verification:** Test API requests and responses using Postman and verify MongoDB operations.
+**Independent Verification:** Tested API requests and responses using Postman and verified MongoDB operations and the returned data.
 
-**Outcome:** Add the actual outcome.
+**Outcome:** Improved understanding and implementation of backend API workflows, including authentication, profile management, project management, deployments, and incident-related operations. Verified API responses and database interactions during development.
 
 ### Development Activity 4 – Debugging and Refactoring
+
 **Task:** Identify and resolve application issues.
 
-**Code0 Assistance:** Add the actual debugging suggestions received.
+**Code0 Assistance:** Used Code0 to analyze debugging scenarios, identify potential causes of frontend and backend issues, and review possible fixes and code improvements.
 
-**Independent Verification:** Reproduce the issue, inspect the relevant code, and verify the fix.
+**Independent Verification:** Reproduced issues, inspected the relevant code, applied fixes, and verified the behavior in the browser and through API requests.
 
-**Outcome:** Add the actual outcome.
+**Outcome:** Resolved identified UI and application logic issues, improved component behavior, and refined parts of the codebase. Also addressed analytics data presentation and frontend integration issues to improve overall application reliability.
 
 ### Development Activity 5 – Testing and Validation
+
 **Task:** Validate important application workflows.
 
-**Code0 Assistance:** Add the actual testing or validation assistance received.
+**Code0 Assistance:** Used Code0 for suggestions on important test scenarios, edge cases, validation checks, and expected application behavior.
 
-**Independent Verification:** Execute the workflows and verify expected results.
+**Independent Verification:** Executed important workflows, checked API responses, verified database operations, and reviewed the application's behavior under valid and invalid inputs.
 
-**Outcome:** Add the actual outcome.
-
-> Replace these placeholders with real Code0 prompts, suggestions, verification steps, and outcomes. Do not claim Code0 performed tasks that it did not assist with.
+**Outcome:** Validated the major application workflows, including user authentication, protected routes, profile updates, project-related operations, deployment and incident management, and analytics data display. Identified areas requiring further improvement and documented known limitations.
 
 ---
 
 ## 📸 Screenshots & Demonstration
 
-Add screenshots of the following application screens:
-1. Login and Registration
-2. Main Dashboard
-3. Project Management
-4. Deployment Management
-5. Incident Management
-6. Analytics Dashboard
-7. Activity Logs
-8. Account Settings
+The following screenshots show the main screens and workflows available in DeployPulse.
 
-Suggested repository structure:
+### 1. Authentication
 
-```text
-docs/
-└── screenshots/
-    ├── login.png
-    ├── dashboard.png
-    ├── projects.png
-    ├── deployments.png
-    ├── incidents.png
-    ├── analytics.png
-    ├── activity-logs.png
-    └── account.png
-```
+**Login Page**
 
-After adding screenshots, reference them using relative paths, for example:
+![DeployPulse Login](docs/login.png)
 
-```markdown
-![DeployPulse Dashboard](docs/screenshots/dashboard.png)
-```
+**Registration Page**
+
+![DeployPulse Registration](docs/register.png)
+
+### 2. Dashboard
+
+![DeployPulse Dashboard](docs/dashboard.png)
+
+### 3. Project Management
+
+![DeployPulse Projects](docs/projects.png)
+
+### 4. Deployment Management
+
+![DeployPulse Deployments](docs/deployments.png)
+
+### 5. Incident Management
+
+![DeployPulse Incidents](docs/incidents.png)
+
+### 6. Analytics Dashboard
+
+![DeployPulse Analytics](docs/analytics.png)
+
+### 7. Activity Logs
+
+![DeployPulse Activity Logs](docs/activities.png)
+
+### 8. Account Settings
+
+![DeployPulse Account Settings](docs/settings.png)
 
 ### Demo Video
-Add your demonstration video link here: `YOUR_DEMO_VIDEO_URL`
+
+Add your demonstration video link here: `https://drive.google.com/file/d/1Qb-ixZmPLElIuKPprcWhep2w1ATNxvgk/view?usp=drive_link`
 
 ---
 
 ## 🔮 Future Improvements
+
 - Integration with cloud providers such as AWS and DigitalOcean.
 - Automated deployment execution.
 - Real-time deployment monitoring.
@@ -381,7 +404,7 @@ Add your demonstration video link here: `YOUR_DEMO_VIDEO_URL`
 **Zaid Kamboo**  
 MERN Stack Developer
 
-GitHub: `YOUR_GITHUB_PROFILE_URL`
+GitHub: `[Visit my github.](https://github.com/zaidKamboo)`
 
 ---
 
