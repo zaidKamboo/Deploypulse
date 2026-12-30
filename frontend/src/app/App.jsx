@@ -1,7 +1,6 @@
 import { RouterProvider } from "react-router-dom";
 import router from "./router";
 import ErrorBoundary from "../components/common/ErrorBoundary";
-
 function App() {
   return (
     <ErrorBoundary>
@@ -9,5 +8,4 @@ function App() {
     </ErrorBoundary>
   );
 }
-
 export default App;
